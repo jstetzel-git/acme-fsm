@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write(src/**)",
+      "Write(tests/**)",
+      "Write(prisma/schema.prisma)",
+      "Write(*.md)",
+      "Write(package.json)",
+      "Write(tsconfig.json)",
+      "Write(.eslintrc*)",
+      "Write(.prettierrc*)",
+      "Bash(npm *)",
+      "Bash(npx prisma generate)",
+      "Bash(npx prisma migrate dev *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git add src/* tests/* prisma/*)",
+      "Bash(git commit *)",
+      "Bash(git checkout *)",
+      "Bash(git push origin feature/*)"
+    ],
+    "deny": [
+      "Write(terraform/**)",
+      "Write(.github/**)",
+      "Write(src/config/**)",
+      "Write(prisma/migrations/**)",
+      "Bash(gcloud run deploy *-production *)",
+      "Bash(gcloud iam *)",
+      "Bash(gcloud sql *)",
+      "Bash(terraform *)"
+    ]
+  }
+}
